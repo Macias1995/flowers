@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flores para tu casa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Alex+Brush&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream: #FFF8EC;
+    --cream-deep: #FBEEDA;
+    --rose-deep: #B23A48;
+    --rose-mid: #D9636F;
+    --rose-light: #F0A5AD;
+    --leaf: #6E8F4E;
+    --leaf-dark: #4E6B37;
+    --daisy: #F4C430;
+    --daisy-dark: #D89E1F;
+    --ink: #5A3E2B;
+    --ink-soft: #8A6B52;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 50% 0%, var(--cream-deep), var(--cream) 60%);
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.2rem;
+  }
+
+  .card{
+    position: relative;
+    max-width: 620px;
+    width: 100%;
+    background: #fffdf9;
+    border-radius: 18px;
+    padding: 3.4rem 2.6rem 3rem;
+    box-shadow: 0 24px 60px rgba(90, 62, 43, 0.14), 0 2px 8px rgba(90,62,43,0.08);
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .card::before{
+    content: "";
+    position: absolute; inset: 14px;
+    border: 1px solid rgba(178,58,72,0.22);
+    border-radius: 10px;
+    pointer-events: none;
+  }
+
+  .bouquet{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+  }
+  .bouquet svg{ display:block; }
+
+  .eyebrow{
+    font-family: 'Inter', sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 1rem 0 0.3rem;
+  }
+
+  h1{
+    font-family: 'Alex Brush', cursive;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 7vw, 3.4rem);
+    color: var(--rose-deep);
+    margin: 0.2rem 0 1.6rem;
+    line-height: 1;
+  }
+
+  .divider{
+    display: flex; align-items: center; justify-content: center; gap: 0.7rem;
+    margin: 0 0 1.8rem;
+  }
+  .divider .line{ width: 46px; height: 1px; background: rgba(178,58,72,0.35); }
+  .divider svg{ width: 16px; height: 16px; }
+
+  .poem p{
+    font-size: clamp(1.12rem, 2.6vw, 1.32rem);
+    line-height: 1.85;
+    font-style: italic;
+    color: var(--ink);
+    margin: 0 0 1.4rem;
+  }
+  .poem p:last-child{ margin-bottom: 0; }
+
+  .names{
+    margin-top: 2.1rem;
+    display: flex;
+    justify-content: center;
+    gap: 2.4rem;
+    flex-wrap: wrap;
+  }
+  .name-tag{
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  }
+  .name-tag span{
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+  }
+
+  .corner{
+    position: absolute;
+    width: 92px; height: 92px;
+    opacity: 0.9;
+    pointer-events: none;
+  }
+  .corner.tl{ top: -14px; left: -14px; transform: rotate(-8deg); }
+  .corner.br{ bottom: -14px; right: -14px; transform: rotate(172deg); }
+
+  @media (max-width: 480px){
+    .card{ padding: 2.6rem 1.5rem 2.4rem; }
+    .corner{ width: 66px; height: 66px; }
+    .names{ gap: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <svg class="corner tl" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M8 90 Q10 40 40 15" stroke="#6E8F4E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M18 55 Q28 48 22 38" stroke="#6E8F4E" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g transform="translate(38,14) scale(0.55)">
+      <g>
+        <circle cx="0" cy="0" r="13" fill="#D9636F"/>
+        <path d="M0,-13 C10,-13 15,-4 8,3 C14,-2 16,8 6,10 C12,6 8,15 -2,12 C4,14 -6,17 -8,8 C-14,12 -15,2 -6,-1 C-14,-3 -10,-13 0,-13 Z" fill="#B23A48"/>
+      </g>
+    </g>
+    <g transform="translate(20,70) scale(0.5)">
+      <circle cx="0" cy="0" r="5" fill="#D89E1F"/>
+      <g fill="#F4C430">
+        <ellipse cx="0" cy="-11" rx="4" ry="7"/>
+        <ellipse cx="0" cy="11" rx="4" ry="7"/>
+        <ellipse cx="-11" cy="0" rx="7" ry="4"/>
+        <ellipse cx="11" cy="0" rx="7" ry="4"/>
+        <ellipse cx="-7.8" cy="-7.8" rx="4" ry="7" transform="rotate(45 -7.8 -7.8)"/>
+        <ellipse cx="7.8" cy="7.8" rx="4" ry="7" transform="rotate(45 7.8 7.8)"/>
+        <ellipse cx="-7.8" cy="7.8" rx="4" ry="7" transform="rotate(-45 -7.8 7.8)"/>
+        <ellipse cx="7.8" cy="-7.8" rx="4" ry="7" transform="rotate(-45 7.8 -7.8)"/>
+      </g>
+      <circle cx="0" cy="0" r="5" fill="#D89E1F"/>
+    </g>
+  </svg>
+
+  <svg class="corner br" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M8 90 Q10 40 40 15" stroke="#6E8F4E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M18 55 Q28 48 22 38" stroke="#6E8F4E" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g transform="translate(38,14) scale(0.55)">
+      <circle cx="0" cy="0" r="13" fill="#D9636F"/>
+      <path d="M0,-13 C10,-13 15,-4 8,3 C14,-2 16,8 6,10 C12,6 8,15 -2,12 C4,14 -6,17 -8,8 C-14,12 -15,2 -6,-1 C-14,-3 -10,-13 0,-13 Z" fill="#B23A48"/>
+    </g>
+    <g transform="translate(20,70) scale(0.5)">
+      <g fill="#F4C430">
+        <ellipse cx="0" cy="-11" rx="4" ry="7"/>
+        <ellipse cx="0" cy="11" rx="4" ry="7"/>
+        <ellipse cx="-11" cy="0" rx="7" ry="4"/>
+        <ellipse cx="11" cy="0" rx="7" ry="4"/>
+        <ellipse cx="-7.8" cy="-7.8" rx="4" ry="7" transform="rotate(45 -7.8 -7.8)"/>
+        <ellipse cx="7.8" cy="7.8" rx="4" ry="7" transform="rotate(45 7.8 7.8)"/>
+        <ellipse cx="-7.8" cy="7.8" rx="4" ry="7" transform="rotate(-45 -7.8 7.8)"/>
+        <ellipse cx="7.8" cy="-7.8" rx="4" ry="7" transform="rotate(-45 7.8 -7.8)"/>
+      </g>
+      <circle cx="0" cy="0" r="5" fill="#D89E1F"/>
+    </g>
+  </svg>
+
+  <div class="bouquet">
+    <!-- Rosa grande -->
+    <svg width="64" height="86" viewBox="0 0 64 86" xmlns="http://www.w3.org/2000/svg">
+      <path d="M32 40 C30 55 30 68 32 82" stroke="#4E6B37" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M32 58 Q42 56 44 64" stroke="#4E6B37" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="46" cy="65" rx="8" ry="4" fill="#6E8F4E" transform="rotate(25 46 65)"/>
+      <path d="M32 46 Q20 48 18 40" stroke="#4E6B37" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="16" cy="39" rx="8" ry="4" fill="#6E8F4E" transform="rotate(-25 16 39)"/>
+      <circle cx="32" cy="24" r="20" fill="#D9636F"/>
+      <path d="M32,4 C48,4 56,18 46,28 C55,22 58,38 44,42 C53,37 47,52 33,47 C41,50 25,56 21,44 C12,50 8,36 20,30 C10,28 15,4 32,4 Z" fill="#B23A48"/>
+      <path d="M32,10 C42,10 47,18 41,24 C46,20 48,30 39,33" fill="none" stroke="#8B2635" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+    </svg>
+
+    <!-- Margarita amarilla -->
+    <svg width="52" height="72" viewBox="0 0 52 72" xmlns="http://www.w3.org/2000/svg">
+      <path d="M26 34 C24 48 24 60 26 70" stroke="#4E6B37" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="14" cy="52" rx="9" ry="4" fill="#6E8F4E" transform="rotate(-20 14 52)"/>
+      <g transform="translate(26,20)">
+        <g fill="#F4C430">
+          <ellipse cx="0" cy="-17" rx="6" ry="11"/>
+          <ellipse cx="0" cy="17" rx="6" ry="11"/>
+          <ellipse cx="-17" cy="0" rx="11" ry="6"/>
+          <ellipse cx="17" cy="0" rx="11" ry="6"/>
+          <ellipse cx="-12" cy="-12" rx="6" ry="11" transform="rotate(45 -12 -12)"/>
+          <ellipse cx="12" cy="12" rx="6" ry="11" transform="rotate(45 12 12)"/>
+          <ellipse cx="-12" cy="12" rx="6" ry="11" transform="rotate(-45 -12 12)"/>
+          <ellipse cx="12" cy="-12" rx="6" ry="11" transform="rotate(-45 12 -12)"/>
+        </g>
+        <circle cx="0" cy="0" r="8" fill="#D89E1F"/>
+      </g>
+    </svg>
+
+    <!-- Rosa pequeña -->
+    <svg width="50" height="64" viewBox="0 0 50 64" xmlns="http://www.w3.org/2000/svg">
+      <path d="M25 30 C23 42 23 52 25 62" stroke="#4E6B37" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="36" cy="46" rx="7" ry="3.4" fill="#6E8F4E" transform="rotate(22 36 46)"/>
+      <circle cx="25" cy="17" r="15" fill="#E28A94"/>
+      <path d="M25,3 C37,3 43,13 35,21 C42,17 44,29 33,32 C40,28 35,39 24,35 C30,38 18,42 15,33 C8,38 5,27 14,22 C6,20 11,3 25,3 Z" fill="#D9636F"/>
+    </svg>
+  </div>
+
+  <p class="eyebrow">Con cariño</p>
+  <h1>Flores para tu casa</h1>
+
+  <div class="divider">
+    <span class="line"></span>
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="12" cy="12" r="3" fill="#D89E1F"/>
+      <g fill="#F4C430">
+        <ellipse cx="12" cy="4" rx="2.4" ry="4"/>
+        <ellipse cx="12" cy="20" rx="2.4" ry="4"/>
+        <ellipse cx="4" cy="12" rx="4" ry="2.4"/>
+        <ellipse cx="20" cy="12" rx="4" ry="2.4"/>
+      </g>
+      <circle cx="12" cy="12" r="3" fill="#D89E1F"/>
+    </svg>
+    <span class="line"></span>
+  </div>
+
+  <div class="poem">
+    <p>Te dejo estas flores para adornar tu casa,<br>
+    que la más roja se quede cuidando la entrada.</p>
+
+    <p>Que ninguna mañana les falte agua,<br>
+    que tus manos las despierten temprano, con calma.</p>
+
+    <p>A cada una puedes ponerle un nombre,<br>
+    para que atiendan siempre a tu llamada.</p>
+
+    <p>Que la rosa más consentida lleve tu nombre,<br>
+    y la margarita amarilla se llame como el sol de tus tardes.</p>
+  </div>
+
+  <div class="names">
+    <div class="name-tag">
+      <svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="#D9636F"/><path d="M15,3 C24,3 28,11 22,16 C27,13 29,22 21,24 C26,21 23,29 16,26 C20,28 11,31 9,25 C4,28 2,20 8,17 C3,16 6,3 15,3 Z" fill="#B23A48"/></svg>
+      <span>Valeria</span>
+    </div>
+    <div class="name-tag">
+      <svg width="30" height="30" viewBox="0 0 30 30">
+        <g fill="#F4C430">
+          <ellipse cx="15" cy="6" rx="3.2" ry="6"/>
+          <ellipse cx="15" cy="24" rx="3.2" ry="6"/>
+          <ellipse cx="6" cy="15" rx="6" ry="3.2"/>
+          <ellipse cx="24" cy="15" rx="6" ry="3.2"/>
+        </g>
+        <circle cx="15" cy="15" r="4.5" fill="#D89E1F"/>
+      </svg>
+      <span>El sol de tus mañanas</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
